@@ -50,7 +50,7 @@
     "baseline-browser-mapping": "^2.11.20",
     "eslint": "^10",
     "eslint-config-next": "^16.4.2",
-    "prisma": "^7.9.1",
+    "prisma": "^8.0.1",
     "tailwindcss": "^4",
     "tsx": "^4.19.3",
     "typescript": "^6.0.3"
